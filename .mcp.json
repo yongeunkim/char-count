@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "char-count": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--script",
+        "${CLAUDE_PLUGIN_ROOT}/servers/글자수서버.py"
+      ]
+    }
+  }
+}

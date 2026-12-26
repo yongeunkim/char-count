@@ -1,0 +1,14 @@
+{
+  "name": "char-count-market",
+  "description": "B반 실습용 마켓플레이스: char-count 플러그인 하나가 들어 있습니다",
+  "owner": {
+    "name": "B반 실습"
+  },
+  "plugins": [
+    {
+      "name": "char-count",
+      "source": "./",
+      "description": "글자 수 제한에 맞게 글을 줄이고, 글자 수를 코드로 세어 주는 플러그인"
+    }
+  ]
+}
